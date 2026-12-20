@@ -32,6 +32,7 @@ If you move the game, update `plugins/gta6-custom-radio/vice-audio.txt` with the
 ### Optional Radio Controls v1.0.0
 
 Install `RadioControls.asi` separately for the controls below. VICE HITS can play without the panel.
+Click the link to download: https://github.com/WuantezZ/Radio-Controls-VI
 
 ### Controls
 
