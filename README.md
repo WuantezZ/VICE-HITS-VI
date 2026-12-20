@@ -76,6 +76,7 @@ Oyun klasörünü taşırsan `plugins/gta6-custom-radio/vice-audio.txt` dosyası
 ### İsteğe bağlı Radio Controls v1.0.0
 
 Aşağıdaki kontroller için `RadioControls.asi` ayrıca kurulmalıdır. VICE HITS bu panel olmadan da müzik çalar.
+İndirmek için: https://github.com/WuantezZ/Radio-Controls-VI
 
 ### Kontroller
 
