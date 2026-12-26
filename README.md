@@ -1,4 +1,4 @@
-# VICE HITS · v1.1.0
+# VICE HITS 
 
 **802 tracks · 23 sources · 52 hours · 18.3 MB download**
 
